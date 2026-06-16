@@ -54,6 +54,16 @@ ocean_proximity_INLAND
 households
 ```
 
+## Results Charts
+
+### Feature Selection Performance
+
+![Feature selection performance all-in-one](./feature_selection_performance_allinone.png)
+
+### Feature Selection Performance with Hill Climbing and Genetic Algorithm
+
+![Feature selection performance with hill climbing and genetic algorithm](./california_housing_results/feature_selection_performance_hillclimbing_ga.png)
+
 ## Repository Structure
 
 ```text
