@@ -1,0 +1,2 @@
+Rule,Sweet Spot k,Method,Test R2,Test RMSE,Maximum Frontier R2,R2 Retained,Selected Features
+Smallest k reaching 98% of maximum frontier R2,7,Lasso (L1),0.6194752840905627,70614.6588301816,0.629542620418061,0.9840084912427172,"median_income, latitude, longitude, population, total_bedrooms, ocean_proximity_INLAND, households"
